@@ -1,0 +1,7 @@
+{
+  "name": "m-AI-les 5.2",
+  "description": "Een spraakgestuurde assistent voor PABO-studenten om lesvoorbereidingsformulieren in te vullen.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
